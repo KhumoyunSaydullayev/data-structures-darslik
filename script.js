@@ -518,7 +518,7 @@ function renderPrimaryNavbar() {
         btn.className = `nav-tab-1 ${topic.id === currentCategory ? 'active' : ''}`;
         btn.setAttribute('role', 'tab');
         btn.setAttribute('aria-selected', topic.id === currentCategory ? 'true' : 'false');
-        btn.innerHTML = `<span>${topic.icon}</span> <span>${topic.title[currentLang] || topic.title['uz']}</span>`;
+        btn.innerHTML = `<span>${topic.title[currentLang] || topic.title['uz']}</span>`;
         btn.addEventListener('click', () => {
             if (isSorting) stopSorting();
             selectCategory(topic.id);
@@ -598,7 +598,7 @@ function getCurrentTopicAndSub() {
 function updateTopicInfo() {
     const { cat, sub } = getCurrentTopicAndSub();
     if (!sub) return;
-    currentTopicTitle.textContent = `${cat.icon} ${sub.title[currentLang] || sub.title['uz']}`;
+    currentTopicTitle.textContent = `${sub.title[currentLang] || sub.title['uz']}`;
     currentTopicDesc.textContent = sub.desc ? (sub.desc[currentLang] || sub.desc['uz']) : "";
     renderTopicMaterials();
 }

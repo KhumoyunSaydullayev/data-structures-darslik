@@ -4,88 +4,101 @@
    krem fon, kök + sariq aksent, Bricolage sarlavhalar, töq kod oynalari.
    ===================================================================== */
 :root {
-    --bg-color: #f6f3ec;
-    --bg-soft: #efeadf;
-    --header-bg: rgba(246, 243, 236, .88);
+    --bg-color: #fcfdfe;
+    --bg-soft: #f1f5fb;
+    --header-bg: rgba(252, 253, 254, .9);
     --card-bg: #ffffff;
-    --surface-2: #fbf9f4;
-    --border-color: #e4ddcf;
-    --text-color: #17202d;
-    --text-muted: #667185;
-    --text-subtle: #8a8f9c;
-    --primary: #2d5ea8;
-    --primary-hover: #1f4a8a;
-    --primary-light: #e3ecf8;
-    --secondary: #6d4bc2;
-    --accent: #ffc933;
-    --accent-soft: #fff3cc;
-    --success: #17895c;
-    --success-hover: #12704b;
-    --danger: #c9383f;
-    --warning: #b7791f;
-    --bar-color: #2d5ea8;
-    --bar-comparing: #ffc933;
-    --bar-swapping: #c9383f;
-    --bar-sorted: #17895c;
+    --surface-2: #f6f9fd;
+    --border-color: #dce4ef;
+    --text-color: #182440;
+    --text-muted: #64718d;
+    --text-subtle: #8792ab;
+    --primary: #2346b0;
+    --primary-hover: #193585;
+    --primary-light: #e7edfa;
+    --secondary: #7a3fc4;
+    --accent: #8fdc7c;
+    --accent-soft: #e5f8df;
+    --success: #148a5b;
+    --success-hover: #0f6f49;
+    --danger: #d42a3c;
+    --warning: #b26b00;
+    --redpen: #d42a3c;
+    --grid: rgba(59, 104, 178, .085);
+    --grid-strong: rgba(59, 104, 178, .16);
+    --margin-line: rgba(212, 42, 60, .5);
+    --bar-color: #2346b0;
+    --bar-comparing: #ffd93d;
+    --bar-swapping: #d42a3c;
+    --bar-sorted: #148a5b;
     --node-bg: #ffffff;
-    --node-border: #2d5ea8;
-    --code-bg: #0f1726;
-    --code-header-bg: #172136;
-    --code-border: #24304a;
-    --code-text: #dbe4f3;
-    --grad: linear-gradient(0deg, #2d5ea8, #2d5ea8);
-    --grad-success: linear-gradient(0deg, #17895c, #17895c);
-    --grad-danger: linear-gradient(0deg, #c9383f, #c9383f);
-    --ring: 0 0 0 3px rgba(45, 94, 168, .25);
-    --card-shadow: 0 1px 2px rgba(23, 32, 45, .05), 0 8px 24px -12px rgba(23, 32, 45, .18);
-    --card-shadow-hover: 0 2px 6px rgba(23, 32, 45, .06), 0 24px 48px -20px rgba(23, 32, 45, .28);
-    --radius: 14px;
-    --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    --display: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
+    --node-border: #2346b0;
+    --code-bg: #14203a;
+    --code-header-bg: #1a2847;
+    --code-border: #26365a;
+    --code-text: #e3eaf6;
+    --grad: linear-gradient(0deg, #2346b0, #2346b0);
+    --grad-success: linear-gradient(0deg, #148a5b, #148a5b);
+    --grad-danger: linear-gradient(0deg, #d42a3c, #d42a3c);
+    --ring: 0 0 0 3px rgba(35, 70, 176, .28);
+    --card-shadow: 0 1px 0 rgba(24, 36, 64, .05);
+    --card-shadow-hover: 0 1px 0 rgba(24, 36, 64, .04), 0 10px 28px -18px rgba(24, 36, 64, .28);
+    --radius: 8px;
+    --font: "Geologica", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --display: "Geologica", system-ui, sans-serif;
+    --hand: "Caveat", "Segoe Print", cursive;
     --mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
 }
 
 [data-theme="dark"] {
-    --bg-color: #0c111b;
-    --bg-soft: #111827;
-    --header-bg: rgba(12, 17, 27, .88);
-    --card-bg: #131b29;
-    --surface-2: #162032;
-    --border-color: #222e42;
-    --text-color: #e8edf5;
-    --text-muted: #8b97ab;
-    --text-subtle: #6c778b;
-    --primary: #6b9cf0;
-    --primary-hover: #9cbdf6;
-    --primary-light: #1a2944;
-    --secondary: #a58bf0;
-    --accent: #ffcf4d;
-    --accent-soft: #2e2716;
-    --success: #3ccf91;
-    --danger: #ff6b6b;
-    --warning: #f2b84b;
-    --bar-color: #6b9cf0;
-    --bar-comparing: #ffcf4d;
-    --bar-swapping: #ff6b6b;
-    --bar-sorted: #3ccf91;
-    --node-bg: #162032;
-    --node-border: #6b9cf0;
-    --code-bg: #0a0f19;
-    --code-header-bg: #111a2a;
-    --code-border: #1c2740;
-    --grad: linear-gradient(0deg, #6b9cf0, #6b9cf0);
-    --grad-success: linear-gradient(0deg, #3ccf91, #3ccf91);
-    --grad-danger: linear-gradient(0deg, #ff6b6b, #ff6b6b);
-    --ring: 0 0 0 3px rgba(107, 156, 240, .3);
-    --card-shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 30px -14px rgba(0, 0, 0, .6);
-    --card-shadow-hover: 0 2px 6px rgba(0, 0, 0, .3), 0 24px 48px -20px rgba(0, 0, 0, .7);
+    --bg-color: #17231e;
+    --bg-soft: #1d2b25;
+    --header-bg: rgba(23, 35, 30, .9);
+    --card-bg: #1f2f28;
+    --surface-2: #233530;
+    --border-color: #2e4038;
+    --text-color: #edf1ea;
+    --text-muted: #93a598;
+    --text-subtle: #75897c;
+    --primary: #93b7ff;
+    --primary-hover: #bdd1ff;
+    --primary-light: #253a40;
+    --secondary: #c9a7ff;
+    --accent: #a5ec94;
+    --accent-soft: #24402a;
+    --success: #72dca6;
+    --danger: #ff8b8b;
+    --warning: #f5c062;
+    --redpen: #ff9a9a;
+    --grid: rgba(225, 236, 226, .045);
+    --grid-strong: rgba(225, 236, 226, .09);
+    --margin-line: rgba(255, 154, 154, .35);
+    --bar-color: #93b7ff;
+    --bar-comparing: #ffe27a;
+    --bar-swapping: #ff8b8b;
+    --bar-sorted: #72dca6;
+    --node-bg: #233530;
+    --node-border: #93b7ff;
+    --code-bg: #0f1813;
+    --code-header-bg: #14201a;
+    --code-border: #25352d;
+    --grad: linear-gradient(0deg, #93b7ff, #93b7ff);
+    --grad-success: linear-gradient(0deg, #72dca6, #72dca6);
+    --grad-danger: linear-gradient(0deg, #ff8b8b, #ff8b8b);
+    --ring: 0 0 0 3px rgba(147, 183, 255, .3);
+    --card-shadow: 0 1px 0 rgba(0, 0, 0, .2);
+    --card-shadow-hover: 0 1px 0 rgba(0, 0, 0, .2), 0 12px 30px -16px rgba(0, 0, 0, .55);
     color-scheme: dark;
 }
 
 /* ---------- Asos ---------- */
 body, body[data-theme="dark"], [data-theme="dark"] body {
     background: var(--bg-color) !important;
-    background-image: none !important;
+    background-image:
+        linear-gradient(var(--grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px) !important;
+    background-size: 24px 24px !important;
+    background-position: -1px -1px !important;
     color: var(--text-color);
     font-family: var(--font);
     letter-spacing: 0;
@@ -181,7 +194,7 @@ h1, h2, h3, .brand-text, .topic-info-card h2, .topic-info-card h1, .theory-panel
 .site-footer .brand-text { font-size: 1.05rem; }
 .footer-author-info .author-name { font-family: var(--display) !important; color: var(--text-color) !important; letter-spacing: -.02em; }
 .author-bio, .footer-social-desc, .author-org { color: var(--text-muted) !important; }
-.footer-title { color: var(--text-color) !important; font-family: var(--font) !important; font-size: .75rem !important; letter-spacing: .08em !important; text-transform: uppercase; border: 0 !important; }
+.footer-title { color: var(--text-color) !important; font-family: var(--font) !important; font-size: .95rem !important; letter-spacing: 0 !important; text-transform: none; border: 0 !important; }
 .footer-title::after { background: var(--accent) !important; }
 .footer-links-list { display: block !important; columns: 2; column-gap: 28px; }
 .footer-links-list li { break-inside: avoid; }
@@ -212,5 +225,65 @@ h1, h2, h3, .brand-text, .topic-info-card h2, .topic-info-card h1, .theory-panel
 @media (min-width: 769px) {
   .footer-container { max-width: 1760px; grid-template-columns: 1.4fr 1.3fr 1.3fr; gap: 36px; }
 }
-.footer-links-list .ft-group { margin-top: 10px; font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--text-subtle, var(--text-muted)); break-after: avoid; list-style: none; }
+.footer-links-list .ft-group { margin-top: 10px; font-size: .82rem; font-weight: 650; letter-spacing: 0; text-transform: none; color: var(--text-subtle, var(--text-muted)); break-after: avoid; list-style: none; }
 .footer-links-list .ft-group:first-child { margin-top: 0; }
+
+
+/* =====================================================================
+   KATAK DAFTAR — imzo elementlari (2026-12-22)
+   Katakli qoğoz, qizil hoşiya çiziği, qizil ruçkadagi qöl yozuvi,
+   yaşil marker (DSA sayti). Vizualizatsiya — millimetrovka varaği.
+   ===================================================================== */
+body { font-weight: 380; }
+b, strong { font-weight: 650; }
+h1, h2, h3, .brand-text, .topic-info-card h2, .theory-panel-header h3 { letter-spacing: -.03em !important; font-weight: 750; }
+::selection { background: var(--accent); color: #182440; }
+button, input, select { font-family: inherit; }
+.primary-header, .nav-level-1-wrapper, .nav-level-2-wrapper { background-image: none !important; }
+
+/* Bezak emojilari */
+.mat-icon, .theory-pill-icon, .theory-header-icon { display: none !important; }
+.nav-btn-problems, .nav-btn-materials { display: inline-flex !important; align-items: center; gap: 7px; }
+.mat-svg { flex: none; }
+
+/* Mavzu sarlavhasi: daftar varağining boşi */
+.topic-info-card {
+    background: transparent !important; border: 0 !important; box-shadow: none !important; border-radius: 0 !important;
+    border-left: 1.5px solid var(--margin-line) !important; padding: 6px 0 6px 24px !important;
+}
+.topic-info-card::before { display: none !important; }
+.topic-info-card h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem) !important; font-weight: 800 !important; letter-spacing: -.045em !important; line-height: 1.04 !important; }
+.theory-toggle-pill { border-radius: 10px !important; box-shadow: 0 2px 0 var(--primary-hover) !important; }
+
+/* Tablar: faol mavzu marker bilan böyalgan */
+.nav-tab-1.active {
+    background: linear-gradient(100deg, transparent 1%, var(--accent) 3% 97%, transparent 99%) !important;
+    color: #182440 !important; font-weight: 700;
+}
+.nav-tab-2.active { background: var(--accent-soft) !important; border-color: var(--accent) !important; }
+
+/* Vizualizatsiya — millimetrovka */
+.visualization {
+    background:
+        linear-gradient(var(--grid-strong) 1px, transparent 1px) 0 0 / 120px 120px,
+        linear-gradient(90deg, var(--grid-strong) 1px, transparent 1px) 0 0 / 120px 120px,
+        linear-gradient(var(--grid) 1px, transparent 1px) 0 0 / 24px 24px,
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px) 0 0 / 24px 24px,
+        var(--card-bg) !important;
+}
+.status-badge {
+    font-family: var(--hand) !important; font-size: 23px !important; font-weight: 700 !important; line-height: 1.1 !important;
+    color: var(--redpen) !important; background: none !important; border: 0 !important; box-shadow: none !important;
+    text-transform: none !important; letter-spacing: 0 !important;
+}
+.viz-msg { border-radius: 4px 10px 10px 4px !important; border: 1px solid var(--border-color) !important; border-left: 3px solid var(--accent) !important; background: var(--card-bg) !important; }
+.controls-bar, .theory-panel, .code-container { border-radius: 8px !important; }
+.code-container { border-radius: 10px !important; }
+
+/* Tugmalar */
+.btn-primary { box-shadow: 0 2px 0 var(--primary-hover) !important; }
+.btn-warning { color: #182440 !important; }
+[data-theme="dark"] .btn-primary, [data-theme="dark"] .btn-success, [data-theme="dark"] .btn-danger { color: #17231e !important; }
+
+code, pre, textarea { font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
+@media (max-width: 640px) { .topic-info-card { padding-left: 12px !important; } }
